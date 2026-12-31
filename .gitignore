@@ -1,0 +1,19 @@
+# Build output and local release/test artifacts
+build/
+dist/
+
+# Logs and local configuration generated at runtime
+*.log
+*.tmp
+
+# Object files and debug symbols
+*.o
+*.obj
+*.pdb
+
+# Editor / OS noise
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
